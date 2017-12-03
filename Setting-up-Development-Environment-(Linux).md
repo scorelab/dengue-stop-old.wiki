@@ -30,7 +30,7 @@ Type the following commands in your terminal <br>
 ## Troubleshooting
 You're most likely to encounter some of the following errors after you run the command: `react-native run-android`. 
 ### Not accepted terms of Android SDK
-Open android studio and make sure that you create a sameple project with empty activity and accept all of the terms and conditions that pop up on your screen.
+Open android studio and make sure that you create a sample project with empty activity and accept all of the terms and conditions that pop up on your screen.
 ### Android SDK not found
 Run the following commands: <br>
 `sudo apt-get install android-sdk`<br>
